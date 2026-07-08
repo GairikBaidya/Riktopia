@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gairik Baidya | Software & Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Gairik Baidya — Software & Cloud Engineer. Building scalable cloud infrastructure, AI-powered applications, and full-stack web experiences." />
+  <meta name="author" content="Gairik Baidya" />
+  <meta name="keywords" content="Software Engineer, Cloud Engineer, AWS, Python, Machine Learning, Full Stack Developer, React, Node.js" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Gairik Baidya | Software & Cloud Engineer" />
+  <meta property="og:description" content="Software & Cloud Engineer. Building scalable cloud infrastructure, AI-powered applications, and full-stack web experiences." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@gairikbaidya2" />
+  <meta name="twitter:title" content="Gairik Baidya | Software & Cloud Engineer" />
+  <meta name="twitter:description" content="Software & Cloud Engineer. Building scalable cloud infrastructure, AI-powered applications, and full-stack web experiences." />
+  <link rel="icon" href="assets/images/dp.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/images/dp.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ==================== TERMINAL LOADING SCREEN ==================== -->
+  <div id="terminal-loader">
+    <div id="terminal-lines">
+      <div class="terminal-cursor"></div>
+    </div>
+    <div class="crt-overlay"></div>
+  </div>
+
+  <!-- ==================== BACKGROUND LAYER ==================== -->
+  <div id="bg-layer">
+    <div class="vignette"></div>
+    <canvas id="bg-canvas"></canvas>
+  </div>
+
+  <!-- ==================== THEME TOGGLE ==================== -->
+  <div class="theme-toggle-wrapper">
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+      <div class="knob">
+        <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path><path d="M12 20v2"></path>
+          <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+          <path d="M2 12h2"></path><path d="M20 12h2"></path>
+          <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+        <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </div>
+    </button>
+  </div>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <div id="main-content">
+    <main>
+
+      <!-- ===== AVATAR ===== -->
+      <button class="avatar-button" id="avatar-btn" aria-label="Toggle Aura Mode">
+        <div class="avatar-inner">
+          <img src="assets/images/dp.png" alt="Gairik Baidya" width="500" height="500" />
+        </div>
+        <div class="avatar-fade"></div>
+        <div class="avatar-hover-glow"></div>
+      </button>
+
+      <!-- ===== NAME ===== -->
+      <h1 class="name-heading" id="name-heading">
+        <!-- Characters inserted by JS -->
+      </h1>
+
+      <!-- ===== SUBTITLE ROW ===== -->
+      <div class="subtitle-row">
+        <span>/ɡaɪˈrɪk ˈbaɪdjə/</span>
+        <span class="subtitle-dot">•</span>
+        <span>noun</span>
+        <span class="subtitle-dot">•</span>
+        <div style="display:flex;align-items:center;gap:0.5rem;">
+          <div style="display:flex;align-items:center;gap:0.375rem;">
+            <span class="clock-display" id="clock-display">00:00:00</span>
+            <span class="clock-tz">IST</span>
+          </div>
+          <span class="subtitle-dot">•</span>
+          <div style="display:flex;align-items:center;gap:0.5rem;">
+            <span class="lofi-label">lofi</span>
+            <button class="lofi-btn" id="lofi-btn" aria-label="Play Lofi">
+              <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+                <circle cx="18" cy="16" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== POMODORO ===== -->
+      <div class="pomodoro-section">
+        <div style="display:flex;flex-direction:column;align-items:center;gap:0.5rem;">
+          <div class="pomodoro-display" id="pomo-display">25:00</div>
+          <div class="pomodoro-controls">
+            <button class="pomo-btn" id="pomo-start" aria-label="Start">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
+              </svg>
+            </button>
+            <button class="pomo-btn" id="pomo-reset" aria-label="Reset">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+                <path d="M21 3v5h-5"></path>
+                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+                <path d="M8 16H3v5"></path>
+              </svg>
+            </button>
+            <button class="pomo-mode-btn focus" id="pomo-mode">Focus</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== BIO ===== -->
+      <div class="bio-section fade-in-up">
+        <p>
+          software & cloud engineer. full-stack developer with a thing for building scalable systems and ai-powered applications. python enthusiast. open-source contributor when the mood strikes.
+        </p>
+        <p>
+          <span class="bold-accent">23</span>+ repos on <a href="https://github.com/GairikBaidya?tab=repositories" target="_blank" rel="noopener noreferrer">github</a>. always experimenting with cloud infrastructure, machine learning pipelines, and whatever new tech catches my eye.
+        </p>
+      </div>
+
+      <!-- ===== SIDE FEATURE: NEURAL LANDSCAPE BUTTON ===== -->
+      <div class="neural-btn-wrapper fade-in-up">
+        <button id="neural-btn" class="neural-btn-class">
+          <span class="neural-btn-text">side feature: neural landscape</span>
+        </button>
+      </div>
+
+      <!-- ===== EXPERIENCE ===== -->
+      <div class="section-block fade-in-up" id="experience">
+        <h2 class="section-heading">Experience</h2>
+        <div class="experience-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- ===== PROJECTS ===== -->
+      <div class="section-block fade-in-up" id="projects">
+        <h2 class="section-heading">Things I've Built</h2>
+        <div id="projects-grid" class="projects-grid">
+          <!-- Populated by JS -->
+        </div>
+        <div style="display:flex;justify-content:center;margin-top:2.5rem;width:100%;">
+          <button class="view-more-projects-btn" id="projects-toggle-btn" onclick="toggleProjects()">
+            View More Projects
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ===== EDUCATION ===== -->
+      <div class="section-block fade-in-up" id="education">
+        <h2 class="section-heading">Education</h2>
+        <div class="experience-list">
+          <div class="exp-card">
+            <div class="exp-card-header">
+              <div style="display:flex;align-items:center;gap:0.5rem;">
+                <span class="exp-card-title">Brainware University</span>
+              </div>
+              <span class="exp-card-role">Jul 2023 - Jun 2025</span>
+            </div>
+            <div class="education-period">
+              <p>MCA, Computer Applications</p>
+            </div>
+          </div>
+          <div class="exp-card">
+            <div class="exp-card-header">
+              <div style="display:flex;align-items:center;gap:0.5rem;">
+                <span class="exp-card-title">Vidyasagar College, University of Calcutta</span>
+              </div>
+              <span class="exp-card-role">Jul 2019 - Jun 2022</span>
+            </div>
+            <div class="education-period">
+              <p>B.Sc. (Hons.) Computer Science</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== GITHUB CONTRIBUTIONS ===== -->
+      <div class="section-block fade-in-up">
+        <h2 class="section-heading">GitHub Contributions</h2>
+        <div class="github-graph-wrapper">
+          <img src="https://ghchart.rshah.org/22c55e/GairikBaidya" alt="Gairik Baidya's GitHub Contribution Graph" loading="lazy" />
+        </div>
+        <p class="github-note">* yes, this graph updates automatically using live data</p>
+      </div>
+
+      <!-- ===== TECH STACK ===== -->
+      <div class="section-block fade-in-up" id="stack">
+        <h2 class="section-heading">Tech Stack</h2>
+        <p class="tech-stack-intro">i do a bit of everything. here's what i use the most:</p>
+
+        <div style="width:100%;">
+          <div style="display:flex;justify-content:flex-end;">
+            <button class="view-full-stack-btn" id="view-full-stack-btn" onclick="toggleFullStack()">
+              View Full Stack
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+          </div>
+
+          <!-- Marquee -->
+          <div class="marquee-container" id="marquee-container">
+            <div class="marquee-track">
+              <div class="marquee-set" id="marquee-set-1"></div>
+              <div class="marquee-set" id="marquee-set-2"></div>
+            </div>
+          </div>
+
+          <!-- Full Stack Table -->
+          <div class="full-stack-table" id="full-stack-table">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== NOW / INTERESTS ===== -->
+      <div class="section-block fade-in-up">
+        <h2 class="section-heading">When I'm Not Coding</h2>
+        <div class="interests-grid" id="interests-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- ===== WRITINGS & BLOGS ===== -->
+      <div class="section-block fade-in-up">
+        <h2 class="section-heading">Writings & Blogs</h2>
+        <div class="blog-grid">
+          <a href="https://medium.com/@gairikbaidya" target="_blank" class="blog-card">
+            <h3 class="blog-card-title">Event-Driven Serverless Architectures</h3>
+            <p class="blog-card-desc">An exploration into building high-throughput pipelines with AWS SQS, Lambda and S3.</p>
+            <div class="blog-card-meta"><span>Feb 2026</span><span>•</span><span>Medium</span></div>
+          </a>
+          <a href="https://medium.com/@gairikbaidya" target="_blank" class="blog-card">
+            <h3 class="blog-card-title">Deep Learning at the Edge</h3>
+            <p class="blog-card-desc">Optimizing hand gesture recognition model architectures using TensorFlow Lite and OpenCV.</p>
+            <div class="blog-card-meta"><span>Jan 2026</span><span>•</span><span>Medium</span></div>
+          </a>
+        </div>
+      </div>
+
+      <!-- ===== BOOKSHELF ===== -->
+      <div class="section-block fade-in-up">
+        <h2 class="section-heading">Bookshelf</h2>
+        <div class="books-grid">
+          <div>
+            <div class="book-category-title">currently reading</div>
+            <div class="book-item">
+              <div class="book-title">Designing Data-Intensive Applications</div>
+              <div class="book-author">Martin Kleppmann</div>
+            </div>
+          </div>
+          <div>
+            <div class="book-category-title">highly recommended</div>
+            <div class="book-item">
+              <div class="book-title">Clean Code</div>
+              <div class="book-author">Robert C. Martin</div>
+            </div>
+            <div class="book-item">
+              <div class="book-title">Understanding Distributed Systems</div>
+              <div class="book-author">Roberto Vitillo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ===== CONNECT / LINKS ===== -->
+      <div class="section-block fade-in-up" id="contact">
+        <h2 class="section-heading">Let's Connect</h2>
+        <p class="bio-section" style="margin-bottom:1.5rem;">
+          feel free to reach out. whether it's a project idea, an open-source collab, or just to say hi — i'm always down to chat.
+        </p>
+        <div class="blog-grid">
+          <a href="https://github.com/GairikBaidya" target="_blank" class="blog-card" id="connect-github">
+            <h3 class="blog-card-title">GitHub</h3>
+            <p class="blog-card-desc">Check out my repositories and open-source contributions.</p>
+            <div class="blog-card-meta">
+              <span>23+ repos</span>
+              <span>•</span>
+              <span>github.com</span>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/gairikbaidya/" target="_blank" class="blog-card" id="connect-linkedin">
+            <h3 class="blog-card-title">LinkedIn</h3>
+            <p class="blog-card-desc">Professional network and career updates.</p>
+            <div class="blog-card-meta">
+              <span>Software & Cloud</span>
+              <span>•</span>
+              <span>linkedin.com</span>
+            </div>
+          </a>
+        </div>
+        <p class="blog-note" style="margin-top:1rem;">
+          or shoot me an email at <a href="mailto:gairikbaidya@gmail.com">gairikbaidya@gmail.com</a> — i check it more often than i should.
+        </p>
+      </div>
+
+      <!-- ===== FOOTER ===== -->
+      <div class="footer-section fade-in-up">
+        <div class="footer-links">
+          <a href="https://github.com/GairikBaidya" target="_blank" class="footer-link">GitHub</a>
+          <a href="https://www.linkedin.com/in/gairikbaidya/" target="_blank" class="footer-link">LinkedIn</a>
+          <a href="https://x.com/gairikbaidya2" target="_blank" class="footer-link">X / Twitter</a>
+          <a href="mailto:gairikbaidya@gmail.com" class="footer-link">Email</a>
+        </div>
+        <p class="footer-copyright">built with obsession & caffeine · © 2025 gairik baidya</p>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ==================== FLOATING DOCK ==================== -->
+  <div class="floating-dock" id="floating-dock">
+    <!-- GitHub -->
+    <a href="https://github.com/GairikBaidya" target="_blank" rel="noopener noreferrer" class="dock-item" id="dock-github">
+      <span class="tooltip">GitHub</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+      </svg>
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/gairikbaidya/" target="_blank" rel="noopener noreferrer" class="dock-item" id="dock-linkedin">
+      <span class="tooltip">LinkedIn</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+        <rect width="4" height="12" x="2" y="9"></rect>
+        <circle cx="4" cy="4" r="2"></circle>
+      </svg>
+    </a>
+
+    <!-- X / Twitter -->
+    <a href="https://x.com/gairikbaidya2" target="_blank" rel="noopener noreferrer" class="dock-item" id="dock-twitter">
+      <span class="tooltip">X / Twitter</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4l11.733 16h4.267l-11.733 -16h-4.267z"></path>
+        <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path>
+      </svg>
+    </a>
+
+    <!-- Email -->
+    <a href="mailto:gairikbaidya@gmail.com" class="dock-item" id="dock-email">
+      <span class="tooltip">Email</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+      </svg>
+    </a>
+
+    <div class="dock-divider"></div>
+
+    <!-- Lofi Toggle -->
+    <button class="dock-item" id="dock-lofi" aria-label="Toggle Lofi Music">
+      <span class="tooltip">Lofi Music</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18V5l12-2v13"></path>
+        <circle cx="6" cy="18" r="3"></circle>
+        <circle cx="18" cy="16" r="3"></circle>
+      </svg>
+      <div class="dock-lofi-indicator" id="dock-lofi-indicator"></div>
+    </button>
+
+    <!-- QR Code -->
+    <button class="dock-item" id="dock-qr" aria-label="Show QR Code">
+      <span class="tooltip">QR Code</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="5" height="5" x="3" y="3" rx="1"></rect>
+        <rect width="5" height="5" x="16" y="3" rx="1"></rect>
+        <rect width="5" height="5" x="3" y="16" rx="1"></rect>
+        <path d="M21 16h-3a2 2 0 0 0-2 2v3"></path>
+        <path d="M21 21v.01"></path>
+        <path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
+        <path d="M3 12h.01"></path>
+        <path d="M12 3h.01"></path>
+        <path d="M12 16v.01"></path>
+        <path d="M16 12h1"></path>
+        <path d="M21 12v.01"></path>
+        <path d="M12 21v-1"></path>
+      </svg>
+    </button>
+
+    <div class="dock-divider"></div>
+
+    <!-- Theme toggle in dock -->
+    <button class="dock-item" id="dock-theme" aria-label="Toggle Theme">
+      <span class="tooltip">Theme</span>
+      <svg id="dock-theme-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2"></path><path d="M12 20v2"></path>
+        <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+        <path d="M2 12h2"></path><path d="M20 12h2"></path>
+        <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+      </svg>
+      <svg id="dock-theme-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ==================== QR MODAL ==================== -->
+  <div class="qr-modal-overlay" id="qr-modal-overlay">
+    <div class="qr-modal">
+      <h3>Scan to connect</h3>
+      <div id="qr-code-container" style="display:flex;justify-content:center;">
+        <!-- QR generated via canvas in JS -->
+      </div>
+      <p style="font-size:0.75rem;color:var(--text-tertiary);margin-bottom:1rem;">github.com/GairikBaidya</p>
+      <button class="close-btn" onclick="toggleQRModal()">Close</button>
+    </div>
+  </div>
+  <!-- ==================== NEURAL LANDSCAPE OVERLAY ==================== -->
+  <div id="neural-overlay" class="neural-overlay">
+    <div class="neural-controls">
+      <button id="neural-auto-btn" class="neural-control-btn active">Auto: ON</button>
+      <button id="neural-close-btn" class="neural-control-btn">Close</button>
+    </div>
+    <canvas id="neural-canvas"></canvas>
+  </div>
+
+  <!-- ==================== AUDIO (Lofi) ==================== -->
+  <audio id="lofi-audio" loop preload="none">
+    <source src="https://streams.ilovemusic.de/iloveradio17.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

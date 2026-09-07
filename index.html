@@ -2,25 +2,38 @@
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gairik Baidya | Software & Cloud Engineer</title>
-  <meta name="description" content="Portfolio of Gairik Baidya — Software & Cloud Engineer. Building scalable cloud infrastructure, AI-powered applications, and full-stack web experiences." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <title>Gairik Baidya | Software Developer</title>
+  <meta name="description" content="Portfolio of Gairik Baidya — Software Developer. Building web applications with React.js, Next.js, Node.js, and Python, with hands-on experience in AWS cloud services." />
   <meta name="author" content="Gairik Baidya" />
-  <meta name="keywords" content="Software Engineer, Cloud Engineer, AWS, Python, Machine Learning, Full Stack Developer, React, Node.js" />
+  <meta name="keywords" content="Software Developer, Full Stack Developer, AWS, React.js, Next.js, Node.js, Python, MongoDB, MySQL, Docker" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="Gairik Baidya | Software & Cloud Engineer" />
-  <meta property="og:description" content="Software & Cloud Engineer. Building scalable cloud infrastructure, AI-powered applications, and full-stack web experiences." />
+
+  <!-- Resource hints: warm up connections before they're needed -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="dns-prefetch" href="https://ghchart.rshah.org" />
+  <link rel="dns-prefetch" href="https://api.qrserver.com" />
+
+  <meta property="og:title" content="Gairik Baidya | Software Developer" />
+  <meta property="og:description" content="Software Developer. Building web applications with React.js, Next.js, Node.js, and Python, with hands-on experience in AWS cloud services." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:creator" content="@gairikbaidya2" />
-  <meta name="twitter:title" content="Gairik Baidya | Software & Cloud Engineer" />
-  <meta name="twitter:description" content="Software & Cloud Engineer. Building scalable cloud infrastructure, AI-powered applications, and full-stack web experiences." />
+  <meta name="twitter:title" content="Gairik Baidya | Software Developer" />
+  <meta name="twitter:description" content="Software Developer. Building web applications with React.js, Next.js, Node.js, and Python, with hands-on experience in AWS cloud services." />
   <link rel="icon" href="assets/images/dp.png" type="image/png" />
   <link rel="apple-touch-icon" href="assets/images/dp.png" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
+
+  <!-- ==================== READING PROGRESS BAR ==================== -->
+  <div id="reading-progress" aria-hidden="true"></div>
 
   <!-- ==================== TERMINAL LOADING SCREEN ==================== -->
   <div id="terminal-loader">
@@ -61,7 +74,7 @@
       <!-- ===== AVATAR ===== -->
       <button class="avatar-button" id="avatar-btn" aria-label="Toggle Aura Mode">
         <div class="avatar-inner">
-          <img src="assets/images/dp.png" alt="Gairik Baidya" width="500" height="500" />
+          <img src="assets/images/dp.png" alt="Gairik Baidya" width="500" height="500" decoding="async" fetchpriority="high" />
         </div>
         <div class="avatar-fade"></div>
         <div class="avatar-hover-glow"></div>
@@ -97,6 +110,14 @@
         </div>
       </div>
 
+      <!-- ===== AVAILABILITY (Open to Work badge) ===== -->
+      <div class="availability-row fade-in-up">
+        <div class="open-to-work">
+          <span class="open-to-work-dot" aria-hidden="true"></span>
+          <span class="open-to-work-label">Open to opportunities</span>
+        </div>
+      </div>
+
       <!-- ===== POMODORO ===== -->
       <div class="pomodoro-section">
         <div style="display:flex;flex-direction:column;align-items:center;gap:0.5rem;">
@@ -123,11 +144,39 @@
       <!-- ===== BIO ===== -->
       <div class="bio-section fade-in-up">
         <p>
-          software & cloud engineer. full-stack developer with a thing for building scalable systems and ai-powered applications. python enthusiast. open-source contributor when the mood strikes.
+          software developer. building web applications with react.js, next.js, node.js, and python. hands-on with aws cloud services — ec2, vpc, lambda, s3, api gateway. comfortable on both frontend and backend, end to end.
         </p>
         <p>
-          <span class="bold-accent">23</span>+ repos on <a href="https://github.com/GairikBaidya?tab=repositories" target="_blank" rel="noopener noreferrer">github</a>. always experimenting with cloud infrastructure, machine learning pipelines, and whatever new tech catches my eye.
+          currently shipping a real-time collaborative editor, a serverless data pipeline, and a hand gesture recognition app. see what i'm building on <a href="https://github.com/GairikBaidya?tab=repositories" target="_blank" rel="noopener noreferrer">github</a>.
         </p>
+      </div>
+
+      <!-- ===== HERO CTAs ===== -->
+      <div class="hero-ctas fade-in-up">
+        <a href="assets/docs/Gairik_Baidya_Resume.pdf" download class="cta-primary" id="cta-resume" aria-label="Download Gairik Baidya's resume as PDF">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download Resume</span>
+          <span class="cta-meta">PDF</span>
+        </a>
+        <button class="cta-secondary" id="cta-copy-email" aria-label="Copy email address to clipboard">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span id="cta-copy-email-text">Copy Email</span>
+        </button>
+        <button class="cta-ghost" id="cta-command-palette" aria-label="Open command palette">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Quick Actions</span>
+          <kbd class="cta-kbd">⌘K</kbd>
+        </button>
       </div>
 
       <!-- ===== SIDE FEATURE: NEURAL LANDSCAPE BUTTON ===== -->
@@ -192,7 +241,7 @@
       <div class="section-block fade-in-up">
         <h2 class="section-heading">GitHub Contributions</h2>
         <div class="github-graph-wrapper">
-          <img src="https://ghchart.rshah.org/22c55e/GairikBaidya" alt="Gairik Baidya's GitHub Contribution Graph" loading="lazy" />
+          <img src="https://ghchart.rshah.org/22c55e/GairikBaidya" alt="Gairik Baidya's GitHub Contribution Graph" loading="lazy" decoding="async" width="720" height="120" />
         </div>
         <p class="github-note">* yes, this graph updates automatically using live data</p>
       </div>
@@ -287,7 +336,7 @@
             <h3 class="blog-card-title">GitHub</h3>
             <p class="blog-card-desc">Check out my repositories and open-source contributions.</p>
             <div class="blog-card-meta">
-              <span>23+ repos</span>
+              <span>Open source</span>
               <span>•</span>
               <span>github.com</span>
             </div>
@@ -315,7 +364,7 @@
           <a href="https://x.com/gairikbaidya2" target="_blank" class="footer-link">X / Twitter</a>
           <a href="mailto:gairikbaidya@gmail.com" class="footer-link">Email</a>
         </div>
-        <p class="footer-copyright">built with obsession & caffeine · © 2025 gairik baidya</p>
+        <p class="footer-copyright">built with obsession & caffeine · © 2026 gairik baidya</p>
       </div>
 
     </main>
@@ -434,6 +483,32 @@
   <audio id="lofi-audio" loop preload="none">
     <source src="https://streams.ilovemusic.de/iloveradio17.mp3" type="audio/mpeg" />
   </audio>
+
+  <!-- ==================== TOAST NOTIFICATIONS ==================== -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ==================== COMMAND PALETTE (⌘K) ==================== -->
+  <div id="command-palette" class="command-palette" hidden role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="command-backdrop" data-command-close></div>
+    <div class="command-modal">
+      <div class="command-search-wrapper">
+        <svg class="command-search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="command-input" class="command-input" placeholder="Type a command, search sections, or jump to action…" autocomplete="off" spellcheck="false" />
+        <kbd class="command-esc">ESC</kbd>
+      </div>
+      <div id="command-results" class="command-results" role="listbox">
+        <!-- Populated by JS -->
+      </div>
+      <div class="command-footer">
+        <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+        <span><kbd>↵</kbd> select</span>
+        <span><kbd>ESC</kbd> close</span>
+      </div>
+    </div>
+  </div>
 
   <script src="assets/js/script.js"></script>
 </body>

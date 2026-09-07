@@ -11,96 +11,53 @@
     name: 'Gairik Baidya',
     terminalLines: [
       '> initializing system...',
-      '> loading modules: [cloud, ml, fullstack]',
+      '> loading modules: [cloud, fullstack]',
       '> connecting to github.com/GairikBaidya...',
-      '> fetching 23 repositories...',
+      '> fetching repositories...',
       '> compiling portfolio assets...',
-      '> setting up neural pathways...',
+      '> provisioning aws vpc + ec2...',
       '> calibrating gesture recognition...',
-      '> deploying sentiment analysis pipeline...',
-      '> loading AWS event-driven architecture...',
+      '> loading event-driven data pipeline...',
+      '> syncing collaborative editor (yjs crdts)...',
       '> rendering interface...',
       '> system ready.',
       '',
       '> welcome to gairik\'s corner of the internet.',
     ],
     techStack: [
-      // Cloud & Infrastructure
-      { name: 'AWS', icon: 'amazonaws', marquee: true },
-      { name: 'EC2', icon: 'amazonec2' },
-      { name: 'VPC', icon: 'amazonaws' },
-      { name: 'S3', icon: 'amazons3' },
-      { name: 'Lambda', icon: 'awslambda' },
-      { name: 'API Gateway', icon: 'amazonaws' },
-      { name: 'SNS', icon: 'amazonaws' },
-      { name: 'CloudWatch', icon: 'amazoncloudwatch' },
-      { name: 'IAM', icon: 'amazonaws' },
-      { name: 'Route 53', icon: 'amazonaws' },
-      { name: 'Subnet Design', icon: 'amazonaws' },
-
-      // Networking & Security
-      { name: 'Network Segmentation', icon: 'wireshark' },
-      { name: 'DNS Configuration', icon: 'cloudflare' },
-      { name: 'VPN Tunneling', icon: 'openvpn' },
-      { name: 'Route Tables', icon: 'cisco' },
-      { name: 'Pre-Signed URLs', icon: 'amazonaws' },
-      { name: 'CORS', icon: 'html5' },
-
-      // Operating Systems
-      { name: 'Amazon Linux', icon: 'linux' },
-      { name: 'Windows 10', icon: 'windows' },
-      { name: 'Windows 11', icon: 'windows' },
-      { name: 'VM Provisioning', icon: 'virtualbox' },
-
       // Languages
-      { name: 'JavaScript (ES6+)', icon: 'javascript', marquee: true },
+      { name: 'JavaScript', icon: 'javascript', marquee: true },
       { name: 'Python', icon: 'python', marquee: true },
-      { name: 'HTML5', icon: 'html5' },
-      { name: 'CSS3', icon: 'css3' },
       { name: 'SQL', icon: 'mysql' },
 
       // Frontend
       { name: 'React.js', icon: 'react', marquee: true },
-      { name: 'Next.js (SSR/SSG)', icon: 'nextdotjs', marquee: true },
+      { name: 'Next.js', icon: 'nextdotjs', marquee: true },
       { name: 'Tailwind CSS', icon: 'tailwindcss', marquee: true },
-      { name: 'Responsive Design', icon: 'webflow' },
-      { name: 'Cross-Browser Compatibility', icon: 'googlechrome' },
+      { name: 'HTML5', icon: 'html5' },
+      { name: 'CSS3', icon: 'css3' },
 
-      // Backend & APIs
+      // Backend
       { name: 'Node.js', icon: 'nodedotjs', marquee: true },
-      { name: 'Express.js', icon: 'express', marquee: true },
-      { name: 'RESTful API Design', icon: 'postman' },
-      { name: 'Event-Driven & Serverless', icon: 'awslambda' },
+      { name: 'REST APIs', icon: 'postman' },
 
       // Databases
       { name: 'MySQL', icon: 'mysql', marquee: true },
       { name: 'MongoDB', icon: 'mongodb', marquee: true },
-      { name: 'Supabase', icon: 'supabase', marquee: true },
 
-      // AI / ML
-      { name: 'LLM API Integration', icon: 'openai', marquee: true },
-      { name: 'Multimodal ML Pipelines', icon: 'tensorflow', marquee: true },
-
-      // Tools & DevOps
-      { name: 'Git', icon: 'git', marquee: true },
+      // Cloud & Tools
+      { name: 'AWS', icon: 'amazonwebservices', marquee: true },
+      { name: 'Docker', icon: 'docker', marquee: true },
       { name: 'GitHub', icon: 'github', marquee: true },
       { name: 'Linux', icon: 'linux', marquee: true },
-      { name: 'Figma', icon: 'figma', marquee: true },
-      { name: 'N8N', icon: 'n8n', marquee: true },
-      { name: 'Claude Code', icon: 'anthropic', marquee: true },
-      { name: 'Vercel', icon: 'vercel', marquee: true },
-      { name: 'CI/CD Basics', icon: 'githubactions', marquee: true }
+      { name: 'VS Code', icon: 'visualstudiocode' }
     ],
     techStackCategories: {
-      'Cloud & Infrastructure': ['AWS', 'EC2', 'VPC', 'S3', 'Lambda', 'API Gateway', 'SNS', 'CloudWatch', 'IAM', 'Route 53', 'Subnet Design'],
-      'Networking & Security': ['Network Segmentation', 'DNS Configuration', 'VPN Tunneling', 'Route Tables', 'Pre-Signed URLs', 'CORS'],
-      'Operating Systems': ['Amazon Linux', 'Windows 10', 'Windows 11', 'VM Provisioning'],
-      'Languages': ['JavaScript (ES6+)', 'Python', 'HTML5', 'CSS3', 'SQL'],
-      'Frontend': ['React.js', 'Next.js (SSR/SSG)', 'Tailwind CSS', 'Responsive Design', 'Cross-Browser Compatibility'],
-      'Backend & APIs': ['Node.js', 'Express.js', 'RESTful API Design', 'Event-Driven & Serverless'],
-      'Databases': ['MySQL', 'MongoDB', 'Supabase'],
-      'AI / ML': ['LLM API Integration', 'Multimodal ML Pipelines'],
-      'Tools & DevOps': ['Git', 'GitHub', 'Linux', 'Figma', 'N8N', 'Claude Code', 'Vercel', 'CI/CD Basics']
+      'Languages': ['JavaScript', 'Python', 'SQL'],
+      'Frontend': ['React.js', 'Next.js', 'Tailwind CSS', 'HTML5', 'CSS3'],
+      'Backend': ['Node.js', 'REST APIs'],
+      'Databases': ['MySQL', 'MongoDB'],
+      'Cloud & Tools': ['AWS', 'Docker', 'GitHub', 'Linux', 'VS Code']
     },
     interests: [
       { label: 'Gaming', emoji: 'https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png' },
@@ -117,11 +74,11 @@
         id: 'exp-1',
         company: 'Workmates Core2Cloud Solution Ltd',
         role: 'Cloud Engineer Intern',
-        period: 'May 2026 - Present',
+        period: 'May 2026 - July 2026',
         bullets: [
           'Set up AWS VPC infrastructure with public and private subnets, created EC2 instances on Amazon Linux and Windows, and hosted a website using Route 53 DNS with a custom domain.',
-          'Built a serverless pipeline using S3, Lambda, and API Gateway that automatically processes uploaded files and sends email notifications through SNS.',
-          'Connected Lambda to a MySQL database to store data automatically, and used CloudWatch and IAM to keep the system monitored and secure.'
+          'Built a serverless pipeline using S3, Lambda, and API Gateway that automatically processes uploaded CSV files and sends email notifications through SNS.',
+          'Configured IAM roles and CloudWatch logs to keep the system secure, monitored, and free from hardcoded credentials.'
         ]
       },
       {
@@ -147,19 +104,19 @@
     ],
     projects: [
       {
-        title: 'AWS Serverless CSV Pipeline',
+        title: 'Event Driven Data Ingestion Pipeline',
         badge: 'Cloud',
         badgeClass: 'badge-cloud',
-        desc: 'Serverless data pipeline on AWS that automatically processes CSV files using S3, Lambda, and API Gateway, storing data in MySQL. Features IAM security, CloudWatch monitoring, and SNS notifications.',
-        tech: ['amazonwebservices', 'awslambda', 'amazons3', 'mysql', 'python'],
+        desc: 'Serverless pipeline on AWS that automatically processes uploaded CSV files using S3, Lambda, and API Gateway, storing records in a MySQL database. IAM and CloudWatch keep the system secure and monitored, with SNS sending an email notification after each successful upload.',
+        tech: ['awslambda', 'amazons3', 'amazonwebservices', 'amazonwebservices', 'mysql', 'python'],
         link: 'https://github.com/GairikBaidya/AWS-Event-Driven-Data-Ingestion-Pipeline'
       },
       {
-        title: 'Real-Time Hand Gesture Web App',
-        badge: 'AI/ML',
+        title: 'Real-Time Hand Gesture Recognition Web App',
+        badge: 'AI/CV',
         badgeClass: 'badge-ai',
-        desc: 'In-browser real-time hand gesture recognition web app with live visual feedback. Utilizes computer vision and deep learning keypoint tracking without requiring model training.',
-        tech: ['react', 'typescript', 'vite', 'tailwindcss', 'googlechrome'],
+        desc: 'Browser app that recognizes 10 hand gestures in real time using React, TypeScript, and Google MediaPipe, running fully client-side with live visual feedback.',
+        tech: ['react', 'typescript', 'vite', 'tailwindcss'],
         link: 'https://github.com/GairikBaidya/GestureIQ-real-time-hand-gesture-recognition-web-app'
       },
       {
@@ -171,11 +128,11 @@
         link: 'https://github.com/GairikBaidya/Multimodal-Sentiment-Analysis'
       },
       {
-        title: 'CollabCode',
+        title: 'Real Time Collaborative Web IDE',
         badge: 'Web IDE',
         badgeClass: 'badge-web',
-        desc: 'Real-time collaborative web IDE with live code execution, multi-user cursors, and custom workspaces. Powered by WebSockets and Redis cache.',
-        tech: ['react', 'nodedotjs', 'socketdotio', 'redis', 'express'],
+        desc: 'Real-time collaborative code editor where multiple users can write and edit code together in the same room, similar to Google Docs but for code. Yjs CRDTs and Socket.IO for conflict-free live sync, Monaco Editor for the coding interface, deployed on AWS EC2 with Docker.',
+        tech: ['react', 'nodedotjs', 'socketdotio', 'docker'],
         link: 'https://github.com/GairikBaidya/CollabCode-Real-Time-Collaborative-Web-IDE'
       },
       {
@@ -330,6 +287,8 @@
 
   // ==================== LIVE CLOCK (IST) ====================
   function updateClock() {
+    // Skip work entirely when the tab is hidden — saves CPU + battery.
+    if (document.hidden) return;
     const now = new Date();
     const ist = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }));
     const h = String(ist.getHours()).padStart(2, '0');
@@ -359,7 +318,7 @@
         const modeLabel = this.isFocus ? 'Focus' : 'Break';
         document.title = `(${min}:${sec}) ${modeLabel} | ${CONFIG.name}`;
       } else {
-        document.title = `${CONFIG.name} | Software & Cloud Engineer`;
+        document.title = `${CONFIG.name} | Software Developer`;
       }
     },
 
@@ -477,55 +436,7 @@
   // ==================== GET ICON URL HELPER ====================
   function getIconUrl(tech) {
     if (tech.customUrl) return tech.customUrl;
-
-    const specialSlugs = {
-      'AWS': 'amazonwebservices',
-      'EC2': 'amazonec2',
-      'VPC': 'amazonwebservices',
-      'S3': 'amazons3',
-      'Lambda': 'awslambda',
-      'API Gateway': 'amazonwebservices',
-      'SNS': 'amazonwebservices',
-      'CloudWatch': 'amazoncloudwatch',
-      'IAM': 'amazonwebservices',
-      'Route 53': 'amazonwebservices',
-      'Subnet Design': 'amazonwebservices',
-      'Pre-Signed URLs': 'amazonwebservices',
-      'Amazon Linux': 'linux',
-      'Windows 10': 'windows',
-      'Windows 11': 'windows',
-      'VM Provisioning': 'virtualbox',
-      'JavaScript (ES6+)': 'javascript',
-      'Python': 'python',
-      'HTML5': 'html5',
-      'CSS3': 'css3',
-      'SQL': 'mysql',
-      'React.js': 'react',
-      'Next.js (SSR/SSG)': 'nextdotjs',
-      'Tailwind CSS': 'tailwindcss',
-      'Responsive Design': 'webflow',
-      'Cross-Browser Compatibility': 'googlechrome',
-      'Node.js': 'nodedotjs',
-      'Express.js': 'express',
-      'RESTful API Design': 'postman',
-      'Event-Driven & Serverless': 'awslambda',
-      'MySQL': 'mysql',
-      'MongoDB': 'mongodb',
-      'Supabase': 'supabase',
-      'LLM API Integration': 'openai',
-      'Multimodal ML Pipelines': 'tensorflow',
-      'Git': 'git',
-      'GitHub': 'github',
-      'Linux': 'linux',
-      'Figma': 'figma',
-      'N8N': 'n8n',
-      'Claude Code': 'anthropic',
-      'Vercel': 'vercel',
-      'CI/CD Basics': 'githubactions'
-    };
-
-    const slug = specialSlugs[tech.name] || tech.icon;
-    return `https://cdn.jsdelivr.net/npm/simple-icons/icons/${slug}.svg`;
+    return `https://cdn.jsdelivr.net/npm/simple-icons/icons/${tech.icon}.svg`;
   }
 
   // ==================== TECH STACK MARQUEE ====================
@@ -621,8 +532,12 @@
     const grid = document.getElementById('projects-grid');
     if (!grid) return;
 
+    // Cache the card NodeList so we don't re-query on every mousemove.
+    let cards = grid.querySelectorAll('.project-card');
+
     grid.addEventListener('mousemove', (e) => {
-      const cards = grid.querySelectorAll('.project-card');
+      // Re-cache if the DOM changed (e.g., after toggleProjects re-renders).
+      if (!cards.length) cards = grid.querySelectorAll('.project-card');
       cards.forEach(card => {
         const rect = card.getBoundingClientRect();
         const x = e.clientX - rect.left;
@@ -630,7 +545,7 @@
         card.style.setProperty('--mouse-x', `${x}px`);
         card.style.setProperty('--mouse-y', `${y}px`);
       });
-    });
+    }, { passive: true });
   }
 
   function renderProjects() {
@@ -748,7 +663,11 @@
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
     let particles = [];
-    let animId;
+    let animId = null;
+    let running = true;
+
+    // Detect small screens — fewer particles to keep mobile smooth.
+    const isSmallScreen = () => window.matchMedia('(max-width: 639px)').matches;
 
     function resize() {
       canvas.width = window.innerWidth;
@@ -757,7 +676,9 @@
 
     function createParticles() {
       particles = [];
-      const count = Math.floor((canvas.width * canvas.height) / 15000);
+      // Smaller screens get a sparser density (~2x less particles).
+      const density = isSmallScreen() ? 30000 : 15000;
+      const count = Math.floor((canvas.width * canvas.height) / density);
       for (let i = 0; i < count; i++) {
         particles.push({
           x: Math.random() * canvas.width,
@@ -790,14 +711,41 @@
       animId = requestAnimationFrame(draw);
     }
 
+    function start() {
+      if (!running) return;
+      running = true;
+      if (animId === null) animId = requestAnimationFrame(draw);
+    }
+
+    function stop() {
+      running = false;
+      if (animId !== null) {
+        cancelAnimationFrame(animId);
+        animId = null;
+      }
+      // Clear the canvas so we don't show stale frames while paused.
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+
     resize();
     createParticles();
-    draw();
+    start();
 
-    window.addEventListener('resize', () => {
-      resize();
-      createParticles();
+    // Pause when the tab is hidden — major battery + CPU win.
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stop();
+      else start();
     });
+
+    // Debounced resize: avoid recreating particles on every pixel of drag.
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        resize();
+        createParticles();
+      }, 150);
+    }, { passive: true });
   }
 
   // ==================== EVENT LISTENERS ====================
@@ -1059,10 +1007,361 @@
     });
   }
 
+  // ==================== TOAST NOTIFICATIONS ====================
+  const Toast = {
+    show(message, type = 'info', duration = 3000) {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+
+      const toast = document.createElement('div');
+      toast.className = `toast ${type}`;
+
+      const iconMap = {
+        success: '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>',
+        error: '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>',
+        info: '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>'
+      };
+
+      toast.innerHTML = `
+        <span class="toast-icon">${iconMap[type] || iconMap.info}</span>
+        <span class="toast-message">${message}</span>
+      `;
+
+      container.appendChild(toast);
+
+      // Auto-dismiss after `duration` ms.
+      setTimeout(() => {
+        toast.classList.add('removing');
+        toast.addEventListener('animationend', () => toast.remove(), { once: true });
+      }, duration);
+    }
+  };
+
+  // ==================== READING PROGRESS BAR ====================
+  function initReadingProgress() {
+    const bar = document.getElementById('reading-progress');
+    if (!bar) return;
+
+    let ticking = false;
+
+    function update() {
+      const doc = document.documentElement;
+      const scrollTop = window.scrollY || doc.scrollTop;
+      const scrollHeight = doc.scrollHeight - doc.clientHeight;
+      const pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      bar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+      ticking = false;
+    }
+
+    function onScroll() {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    }
+
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+  }
+
+  // ==================== COPY EMAIL ====================
+  function initCopyEmail() {
+    const btn = document.getElementById('cta-copy-email');
+    if (!btn) return;
+
+    const email = 'gairikbaidya@gmail.com';
+    const textSpan = document.getElementById('cta-copy-email-text');
+    const originalText = textSpan ? textSpan.textContent : 'Copy Email';
+
+    btn.addEventListener('click', async () => {
+      try {
+        // Modern API (works on HTTPS / localhost).
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(email);
+        } else {
+          // Fallback for older browsers / non-secure contexts.
+          const ta = document.createElement('textarea');
+          ta.value = email;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        }
+
+        btn.classList.add('copied');
+        if (textSpan) textSpan.textContent = 'Copied!';
+        Toast.show(`Email copied — ${email}`, 'success');
+
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          if (textSpan) textSpan.textContent = originalText;
+        }, 2000);
+      } catch (err) {
+        Toast.show('Could not copy. Please copy manually: ' + email, 'error', 4500);
+      }
+    });
+  }
+
+  // ==================== SMOOTH SCROLL TO SECTIONS ====================
+  function smoothScrollTo(targetId) {
+    const el = document.getElementById(targetId);
+    if (!el) return;
+    // Offset for the floating dock + a little breathing room.
+    const offset = 80;
+    const top = el.getBoundingClientRect().top + window.scrollY - offset;
+    window.scrollTo({ top, behavior: 'smooth' });
+  }
+
+  // ==================== COMMAND PALETTE (⌘K) ====================
+  const CommandPalette = {
+    overlay: null,
+    input: null,
+    results: null,
+    items: [],
+    activeIndex: 0,
+    isOpen: false,
+
+    actions: [
+      // Navigate
+      { id: 'go-experience',   group: 'Navigate', label: 'Go to Experience',   shortcut: 'G E', icon: 'briefcase', run: () => smoothScrollTo('experience') },
+      { id: 'go-projects',     group: 'Navigate', label: 'Go to Projects',     shortcut: 'G P', icon: 'code',      run: () => smoothScrollTo('projects') },
+      { id: 'go-education',    group: 'Navigate', label: 'Go to Education',    shortcut: 'G D', icon: 'graduation',run: () => smoothScrollTo('education') },
+      { id: 'go-stack',        group: 'Navigate', label: 'Go to Tech Stack',   shortcut: 'G T', icon: 'layers',    run: () => smoothScrollTo('stack') },
+      { id: 'go-contact',      group: 'Navigate', label: 'Go to Connect',      shortcut: 'G C', icon: 'mail',      run: () => smoothScrollTo('contact') },
+
+      // Actions
+      { id: 'act-resume',      group: 'Actions',  label: 'Download Resume',    shortcut: 'D R', icon: 'download',  run: () => { const a = document.createElement('a'); a.href = 'assets/docs/Gairik_Baidya_Resume.pdf'; a.download = 'Gairik_Baidya_Resume.pdf'; document.body.appendChild(a); a.click(); a.remove(); Toast.show('Resume download started', 'success'); } },
+      { id: 'act-copy',        group: 'Actions',  label: 'Copy Email Address', shortcut: 'C E', icon: 'copy',      run: () => document.getElementById('cta-copy-email')?.click() },
+      { id: 'act-theme',       group: 'Actions',  label: 'Toggle Theme',       shortcut: 'T',   icon: 'theme',     run: () => toggleTheme() },
+      { id: 'act-lofi',        group: 'Actions',  label: 'Play / Pause Lofi',  shortcut: 'L',   icon: 'music',     run: () => toggleLofi() },
+      { id: 'act-qr',          group: 'Actions',  label: 'Show QR Code',       shortcut: 'Q',   icon: 'qr',        run: () => toggleQRModal() },
+      { id: 'act-neural',      group: 'Actions',  label: 'Open Neural Landscape', shortcut: 'N', icon: 'neural',  run: () => { const btn = document.getElementById('neural-btn'); if (btn) btn.click(); } },
+
+      // External
+      { id: 'ext-github',      group: 'External', label: 'Open GitHub Profile', shortcut: '',   icon: 'github',    run: () => window.open('https://github.com/GairikBaidya', '_blank') },
+      { id: 'ext-linkedin',    group: 'External', label: 'Open LinkedIn',       shortcut: '',   icon: 'linkedin',  run: () => window.open('https://www.linkedin.com/in/gairikbaidya/', '_blank') },
+      { id: 'ext-twitter',     group: 'External', label: 'Open X / Twitter',    shortcut: '',   icon: 'twitter',   run: () => window.open('https://x.com/gairikbaidya2', '_blank') },
+      { id: 'ext-email',       group: 'External', label: 'Send Email',          shortcut: '',   icon: 'mail',      run: () => window.location.href = 'mailto:gairikbaidya@gmail.com' }
+    ],
+
+    iconSVG: {
+      briefcase: '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>',
+      code:       '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>',
+      graduation: '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 10 3 12 0v-5"></path></svg>',
+      layers:     '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>',
+      mail:       '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>',
+      download:   '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>',
+      copy:       '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>',
+      theme:      '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>',
+      music:      '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>',
+      qr:         '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path></svg>',
+      neural:     '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><circle cx="5" cy="5" r="2"></circle><circle cx="19" cy="5" r="2"></circle><circle cx="5" cy="19" r="2"></circle><circle cx="19" cy="19" r="2"></circle><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"></path></svg>',
+      github:     '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>',
+      linkedin:   '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>',
+      twitter:    '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16h-4.267z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>'
+    },
+
+    init() {
+      this.overlay = document.getElementById('command-palette');
+      this.input = document.getElementById('command-input');
+      this.results = document.getElementById('command-results');
+      if (!this.overlay || !this.input || !this.results) return;
+
+      // Open triggers
+      const openTriggers = [
+        document.getElementById('cta-command-palette'),
+        document.getElementById('dock-qr') // we won't override QR; using cta only
+      ].filter(Boolean);
+
+      openTriggers.forEach(el => {
+        if (el.id === 'cta-command-palette') {
+          el.addEventListener('click', () => this.open());
+        }
+      });
+
+      // Keyboard shortcut: Cmd+K / Ctrl+K
+      document.addEventListener('keydown', (e) => {
+        const isMac = navigator.platform.toUpperCase().includes('MAC');
+        const cmdOrCtrl = isMac ? e.metaKey : e.ctrlKey;
+        if (cmdOrCtrl && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          this.toggle();
+        }
+        // Slash to open (only when not typing in another input)
+        if (e.key === '/' && !this.isOpen && !['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) {
+          e.preventDefault();
+          this.open();
+        }
+      });
+
+      // Input handling
+      this.input.addEventListener('input', () => this.render());
+      this.input.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          this.move(1);
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          this.move(-1);
+        } else if (e.key === 'Enter') {
+          e.preventDefault();
+          this.execute(this.items[this.activeIndex]?.id);
+        } else if (e.key === 'Escape') {
+          this.close();
+        }
+      });
+
+      // Backdrop click closes
+      this.overlay.addEventListener('click', (e) => {
+        if (e.target.dataset.commandClose !== undefined) this.close();
+      });
+    },
+
+    toggle() {
+      this.isOpen ? this.close() : this.open();
+    },
+
+    open() {
+      if (!this.overlay) return;
+      this.overlay.hidden = false;
+      this.isOpen = true;
+      this.input.value = '';
+      this.activeIndex = 0;
+      this.render();
+      // Focus after the modal is visible.
+      requestAnimationFrame(() => this.input.focus());
+    },
+
+    close() {
+      if (!this.overlay) return;
+      this.overlay.hidden = true;
+      this.isOpen = false;
+    },
+
+    // Simple substring / word-prefix match, scored.
+    match(query, text) {
+      if (!query) return { score: 1, indices: [] };
+      const q = query.toLowerCase();
+      const t = text.toLowerCase();
+      if (t.startsWith(q)) return { score: 3, indices: [0, q.length] };
+      const idx = t.indexOf(q);
+      if (idx >= 0) return { score: 2, indices: [idx, idx + q.length] };
+      // Word-prefix match
+      const words = t.split(/\s+/);
+      let acc = 0;
+      for (const w of words) {
+        acc = t.indexOf(w, acc);
+        if (w.startsWith(q)) return { score: 1.5, indices: [acc, acc + q.length] };
+      }
+      return { score: 0, indices: [] };
+    },
+
+    render() {
+      const query = this.input.value.trim();
+      const matched = this.actions
+        .map(a => {
+          const labelMatch = this.match(query, a.label);
+          const groupMatch = this.match(query, a.group);
+          const bestScore = Math.max(labelMatch.score, groupMatch.score);
+          return { ...a, score: bestScore, labelIndices: labelMatch.indices, groupIndices: groupMatch.indices };
+        })
+        .filter(a => a.score > 0);
+
+      // Sort by score descending
+      matched.sort((a, b) => b.score - a.score);
+
+      if (matched.length === 0) {
+        this.results.innerHTML = '<div class="command-empty">No results for "' + query + '"</div>';
+        this.items = [];
+        return;
+      }
+
+      // Group by category while preserving score order
+      const groups = {};
+      matched.forEach(a => {
+        if (!groups[a.group]) groups[a.group] = [];
+        groups[a.group].push(a);
+      });
+
+      let html = '';
+      let flatIndex = 0;
+      this.items = [];
+      for (const [groupName, groupItems] of Object.entries(groups)) {
+        html += `<div class="command-group-label">${groupName}</div>`;
+        groupItems.forEach(a => {
+          const labelHtml = this.highlight(a.label, a.labelIndices);
+          html += `
+            <div class="command-item ${flatIndex === 0 ? 'active' : ''}" data-id="${a.id}" data-index="${flatIndex}" role="option" tabindex="0">
+              <span class="command-item-icon">${this.iconSVG[a.icon] || ''}</span>
+              <span class="command-item-text">${labelHtml}</span>
+              ${a.shortcut ? `<span class="command-item-kbd">${a.shortcut}</span>` : ''}
+            </div>
+          `;
+          this.items.push(a);
+          flatIndex++;
+        });
+      }
+
+      this.results.innerHTML = html;
+      this.activeIndex = 0;
+
+      // Wire up click + hover handlers
+      this.results.querySelectorAll('.command-item').forEach(el => {
+        el.addEventListener('click', () => this.execute(el.dataset.id));
+        el.addEventListener('mouseenter', () => {
+          const idx = parseInt(el.dataset.index, 10);
+          if (!isNaN(idx)) {
+            this.activeIndex = idx;
+            this.updateActive();
+          }
+        });
+      });
+    },
+
+    highlight(text, indices) {
+      if (!indices || indices.length !== 2) return this.escape(text);
+      const [start, end] = indices;
+      return this.escape(text.slice(0, start)) + '<mark>' + this.escape(text.slice(start, end)) + '</mark>' + this.escape(text.slice(end));
+    },
+
+    escape(s) {
+      return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+    },
+
+    move(delta) {
+      if (!this.items.length) return;
+      this.activeIndex = (this.activeIndex + delta + this.items.length) % this.items.length;
+      this.updateActive();
+      // Scroll into view
+      const active = this.results.querySelector('.command-item.active');
+      if (active) active.scrollIntoView({ block: 'nearest' });
+    },
+
+    updateActive() {
+      this.results.querySelectorAll('.command-item').forEach((el, i) => {
+        el.classList.toggle('active', i === this.activeIndex);
+      });
+    },
+
+    execute(id) {
+      const action = this.actions.find(a => a.id === id);
+      if (!action) return;
+      this.close();
+      // Defer to next frame so the close animation can start cleanly.
+      requestAnimationFrame(() => action.run());
+    }
+  };
+
   // ==================== INITIALIZATION ====================
   function init() {
     initTheme();
     initBackgroundCanvas();
+    initReadingProgress();
+    initCopyEmail();
+    CommandPalette.init();
     renderExperience();
     renderProjects();
     renderMarquee();

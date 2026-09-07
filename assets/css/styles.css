@@ -324,20 +324,12 @@ main {
 .avatar-button {
   position: relative;
   margin-bottom: 0.5rem;
-  width: 10rem;
-  height: 10rem;
+  /* Width/height set in responsive section using clamp() for fluid scaling */
   filter: grayscale(1);
   overflow: hidden;
   cursor: pointer;
   transition: all 0.5s ease;
   border-radius: 50%;
-}
-
-@media (min-width: 640px) {
-  .avatar-button {
-    width: 14rem;
-    height: 14rem;
-  }
 }
 
 .avatar-button:hover {
@@ -416,16 +408,10 @@ main {
    ======================================== */
 .name-heading {
   margin-bottom: 1rem;
-  font-size: 3rem;
+  /* Font-size set in responsive section using clamp() for fluid scaling */
   font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1;
-}
-
-@media (min-width: 640px) {
-  .name-heading {
-    font-size: 4.5rem;
-  }
 }
 
 .name-heading .char {
@@ -1605,16 +1591,108 @@ main {
 /* ========================================
    RESPONSIVE ADJUSTMENTS
    ======================================== */
+
+/* --- Fluid avatar sizing (no breakpoint needed) --- */
+.avatar-button {
+  width: clamp(7rem, 22vw, 10rem);
+  height: clamp(7rem, 22vw, 10rem);
+}
+
+@media (min-width: 640px) {
+  .avatar-button {
+    width: clamp(10rem, 16vw, 14rem);
+    height: clamp(10rem, 16vw, 14rem);
+  }
+}
+
+/* --- Fluid name heading --- */
+.name-heading {
+  font-size: clamp(2.25rem, 8vw, 4.5rem);
+}
+
+@media (min-width: 640px) {
+  .name-heading {
+    font-size: clamp(2.75rem, 6vw, 4.5rem);
+  }
+}
+
+/* --- Touch & mobile polish (applies to all touch devices) --- */
+@media (hover: none) and (pointer: coarse) {
+  /* Remove tap highlight, use our own focus styles instead */
+  .avatar-button,
+  .theme-toggle,
+  .pomo-btn,
+  .pomo-mode-btn,
+  .lofi-btn,
+  .view-more-projects-btn,
+  .view-full-stack-btn,
+  .view-toggle-btn,
+  .dock-item,
+  .blog-card,
+  .interest-item,
+  .stack-item,
+  .close-btn,
+  .neural-control-btn {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Disable hover-only transforms on touch — they cause sticky states after tap */
+  .project-card:hover,
+  .blog-card:hover,
+  .interest-item:hover,
+  .stack-item:hover {
+    transform: none;
+  }
+}
+
+/* --- Tablet & small desktop (≤ 1023px): reduce main content width slightly --- */
+@media (max-width: 1023px) {
+  main {
+    max-width: 44rem;
+  }
+}
+
+/* --- Mobile / small screens (≤ 639px) --- */
 @media (max-width: 639px) {
+  /* Reduce main content padding on phones */
+  #main-content {
+    padding: 3rem 0.875rem 7rem;
+  }
+
+  /* Subtitle row spacing */
+  .subtitle-row {
+    font-size: 0.6875rem;
+    gap: 0.375rem;
+  }
+
+  /* Pomodoro slightly smaller */
+  .pomodoro-display {
+    font-size: 1.875rem;
+  }
+
+  /* Bio text smaller on phones */
+  .bio-section {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+  }
+
+  /* Section heading bigger tap target */
+  .section-heading {
+    font-size: 0.8125rem;
+  }
+
+  /* Dock: smaller, less padding, safe-area aware */
   .floating-dock {
-    bottom: 1rem;
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
     padding: 0.375rem 0.5rem;
-    gap: 0.125rem;
+    gap: 0.25rem;
+    height: auto;
+    max-width: calc(100vw - 1.5rem - env(safe-area-inset-left) - env(safe-area-inset-right));
   }
 
   .dock-item {
-    width: 2rem;
-    height: 2rem;
+    width: 2.25rem;
+    height: 2.25rem;
   }
 
   .dock-item svg {
@@ -1622,8 +1700,142 @@ main {
     height: 1rem;
   }
 
+  .dock-divider {
+    height: 1.5rem;
+  }
+
+  /* Project cards: tighter spacing */
+  .projects-grid {
+    gap: 1rem;
+  }
+
+  .project-card-content {
+    padding: 1.25rem;
+  }
+
+  /* Experience cards: ensure readable on phones */
+  .exp-card-role {
+    font-size: 0.8125rem;
+  }
+
+  /* Theme toggle smaller, position safe-area aware */
+  .theme-toggle-wrapper {
+    top: max(0.75rem, env(safe-area-inset-top));
+    right: max(0.75rem, env(safe-area-inset-right));
+  }
+
+  /* Neural overlay controls: don't crowd the safe area */
+  .neural-controls {
+    top: max(1rem, env(safe-area-inset-top));
+    right: max(1rem, env(safe-area-inset-right));
+  }
+
+  /* QR modal: respect safe areas */
+  .qr-modal {
+    max-width: calc(100vw - 2rem - env(safe-area-inset-left) - env(safe-area-inset-right));
+  }
+}
+
+/* --- Very small phones (≤ 380px: iPhone SE 1st gen, Galaxy Fold cover, etc.) --- */
+@media (max-width: 380px) {
+  #main-content {
+    padding: 2.5rem 0.625rem 6.5rem;
+  }
+
+  .name-heading {
+    font-size: 2rem;
+  }
+
+  .avatar-button {
+    width: 6.5rem;
+    height: 6.5rem;
+  }
+
   .pomodoro-display {
-    font-size: 1.75rem;
+    font-size: 1.625rem;
+  }
+
+  .bio-section {
+    font-size: 0.875rem;
+  }
+
+  .interests-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Stack the experience header so dates don't crowd the company name */
+  .exp-card-header {
+    align-items: flex-start;
+  }
+
+  .exp-card-period {
+    margin-left: 0 !important;
+  }
+}
+
+/* --- Respect users who prefer reduced motion --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Marquee: pause scroll, let users read icons */
+  .marquee-track {
+    animation: none;
+  }
+
+  /* Disable continuous canvas animations */
+  #bg-layer canvas {
+    display: none;
+  }
+
+  /* Disable aura glow pulse */
+  .avatar-button.aura-active::after {
+    animation: none;
+  }
+
+  /* Disable lofi indicator pulse */
+  .dock-lofi-indicator.active {
+    animation: none;
+  }
+}
+
+/* --- Print: clean B&W output for résumés/recruiters --- */
+@media print {
+  #terminal-loader,
+  #bg-layer,
+  .floating-dock,
+  .theme-toggle-wrapper,
+  .neural-overlay,
+  .qr-modal-overlay,
+  .neural-btn-wrapper,
+  .pomodoro-section,
+  .github-graph-wrapper,
+  .pomo-mode-btn,
+  .view-toggle-btn,
+  .view-more-projects-btn,
+  audio {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+
+  .section-block,
+  .bio-section {
+    page-break-inside: avoid;
   }
 }
 
@@ -1719,6 +1931,546 @@ main {
 
 .neural-btn-class:hover .neural-btn-text {
   text-decoration-color: #3b82f6; /* blue accent */
+}
+
+
+/* ========================================
+   READING PROGRESS BAR
+   ======================================== */
+#reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #22c55e, #2dd4bf);
+  z-index: 100;
+  transition: width 0.08s linear;
+  pointer-events: none;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.4);
+}
+
+
+/* ========================================
+   AVAILABILITY (Open to Work) BADGE
+   ======================================== */
+.availability-row {
+  margin-bottom: 1.75rem;
+  display: flex;
+  justify-content: center;
+}
+
+.open-to-work {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.875rem;
+  border-radius: 9999px;
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  color: #16a34a;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+[data-theme="dark"] .open-to-work {
+  background: rgba(74, 222, 128, 0.08);
+  border-color: rgba(74, 222, 128, 0.2);
+  color: #4ade80;
+}
+
+.open-to-work:hover {
+  background: rgba(34, 197, 94, 0.12);
+  border-color: rgba(34, 197, 94, 0.4);
+  transform: translateY(-1px);
+}
+
+.open-to-work-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5);
+  animation: availabilityPulse 2s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+@keyframes availabilityPulse {
+  0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6); }
+  70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+
+/* ========================================
+   HERO CTAs — premium button row
+   ======================================== */
+.hero-ctas {
+  margin: 2rem 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
+  width: 100%;
+}
+
+.cta-primary,
+.cta-secondary,
+.cta-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.125rem;
+  border-radius: 9999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+  text-decoration: none;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cta-primary {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #ffffff;
+  border: 1px solid transparent;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.15) inset, 0 4px 12px rgba(34, 197, 94, 0.25);
+}
+
+.cta-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 8px 20px rgba(34, 197, 94, 0.4);
+}
+
+.cta-primary:active {
+  transform: translateY(0);
+}
+
+.cta-secondary {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.cta-secondary:hover {
+  border-color: var(--text-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.cta-secondary.copied {
+  background: rgba(34, 197, 94, 0.1);
+  border-color: rgba(34, 197, 94, 0.4);
+  color: #16a34a;
+}
+
+[data-theme="dark"] .cta-secondary.copied {
+  background: rgba(74, 222, 128, 0.1);
+  border-color: rgba(74, 222, 128, 0.3);
+  color: #4ade80;
+}
+
+.cta-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.cta-ghost:hover {
+  color: var(--text-primary);
+  border-color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+.cta-meta {
+  font-size: 0.625rem;
+  font-weight: 700;
+  padding: 0.125rem 0.375rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  letter-spacing: 0.05em;
+}
+
+.cta-kbd {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.625rem;
+  padding: 0.125rem 0.375rem;
+  border-radius: 4px;
+  background: var(--bg-tertiary);
+  color: var(--text-tertiary);
+  border: 1px solid var(--border);
+  line-height: 1;
+}
+
+
+/* ========================================
+   COMMAND PALETTE (⌘K)
+   ======================================== */
+.command-palette {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: clamp(4rem, 15vh, 12rem);
+}
+
+.command-palette[hidden] {
+  display: none;
+}
+
+.command-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: commandFadeIn 0.18s ease-out;
+}
+
+[data-theme="light"] .command-backdrop {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+@keyframes commandFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.command-modal {
+  position: relative;
+  width: min(560px, calc(100vw - 2rem));
+  max-height: min(420px, 70vh);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: commandSlideIn 0.22s cubic-bezier(0.25, 1, 0.5, 1);
+  font-family: 'Inter', sans-serif;
+}
+
+@keyframes commandSlideIn {
+  from { opacity: 0; transform: translateY(-12px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.command-search-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.command-search-icon {
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.command-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  font-family: inherit;
+  outline: none;
+  min-width: 0;
+}
+
+.command-input::placeholder {
+  color: var(--text-muted);
+}
+
+.command-esc {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.625rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background: var(--bg-tertiary);
+  color: var(--text-tertiary);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.command-results {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
+
+.command-group-label {
+  padding: 0.5rem 0.75rem 0.375rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-tertiary);
+}
+
+.command-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.1s ease;
+  outline: none;
+}
+
+.command-item.active,
+.command-item:hover {
+  background: var(--bg-secondary);
+}
+
+.command-item-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 6px;
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.command-item.active .command-item-icon {
+  background: var(--accent-primary);
+  color: var(--bg);
+}
+
+.command-item-text {
+  flex: 1;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.command-item-text mark {
+  background: transparent;
+  color: var(--accent-primary);
+  font-weight: 700;
+}
+
+.command-item-kbd {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6875rem;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.command-empty {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--text-tertiary);
+  font-size: 0.875rem;
+}
+
+.command-footer {
+  display: flex;
+  gap: 1rem;
+  padding: 0.625rem 1rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg-secondary);
+  font-size: 0.6875rem;
+  color: var(--text-tertiary);
+}
+
+.command-footer kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.125rem;
+  height: 1.125rem;
+  padding: 0 0.25rem;
+  margin: 0 0.125rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.625rem;
+  border-radius: 4px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+
+/* ========================================
+   TOAST NOTIFICATIONS
+   ======================================== */
+.toast-container {
+  position: fixed;
+  bottom: 5.5rem;
+  right: 1.5rem;
+  z-index: 150;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.5rem;
+  pointer-events: none;
+  max-width: calc(100vw - 3rem);
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+  font-size: 0.8125rem;
+  color: var(--text-primary);
+  pointer-events: auto;
+  animation: toastSlideIn 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+  min-width: 200px;
+  max-width: 360px;
+}
+
+.toast.removing {
+  animation: toastSlideOut 0.2s ease-in forwards;
+}
+
+.toast-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.toast.success .toast-icon {
+  background: rgba(34, 197, 94, 0.12);
+  color: #16a34a;
+}
+
+[data-theme="dark"] .toast.success .toast-icon {
+  background: rgba(74, 222, 128, 0.15);
+  color: #4ade80;
+}
+
+.toast.error .toast-icon {
+  background: rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+}
+
+.toast.info .toast-icon {
+  background: rgba(59, 130, 246, 0.12);
+  color: #2563eb;
+}
+
+[data-theme="dark"] .toast.info .toast-icon {
+  background: rgba(96, 165, 250, 0.15);
+  color: #60a5fa;
+}
+
+.toast-message {
+  flex: 1;
+  line-height: 1.4;
+}
+
+@keyframes toastSlideIn {
+  from { opacity: 0; transform: translateX(20px) scale(0.95); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+@keyframes toastSlideOut {
+  to { opacity: 0; transform: translateX(20px) scale(0.95); }
+}
+
+
+/* ========================================
+   SMALL-SCREEN TWEAKS for new components
+   ======================================== */
+@media (max-width: 639px) {
+  .hero-ctas {
+    gap: 0.5rem;
+    margin: 1.5rem 0 0.75rem;
+  }
+
+  .cta-primary,
+  .cta-secondary,
+  .cta-ghost {
+    padding: 0.5625rem 0.875rem;
+    font-size: 0.75rem;
+  }
+
+  .cta-ghost {
+    /* On phones the ⌘K hint is noise — hide it, keep the action label */
+    display: none;
+  }
+
+  .cta-meta,
+  .cta-kbd {
+    font-size: 0.5625rem;
+  }
+
+  .toast-container {
+    right: 0.75rem;
+    bottom: 5rem;
+    left: 0.75rem;
+    max-width: none;
+  }
+
+  .toast {
+    font-size: 0.75rem;
+  }
+
+  .command-modal {
+    max-height: 80vh;
+  }
+
+  .command-footer {
+    gap: 0.625rem;
+    font-size: 0.625rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .open-to-work-label {
+    font-size: 0.6875rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .open-to-work-dot {
+    animation: none;
+  }
+
+  #reading-progress {
+    transition: none;
+  }
+
+  .command-modal,
+  .command-backdrop,
+  .toast {
+    animation: none;
+  }
+
+  .cta-primary,
+  .cta-secondary,
+  .cta-ghost {
+    transition: none;
+  }
 }
 
 
